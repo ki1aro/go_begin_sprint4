@@ -75,8 +75,7 @@ func TrainingInfo(data string, weight, height float64) (string, error) {
 		if err != nil {
 			return "", err
 		}
-		outputFormat := "Тип тренировки: %s\nДлительность: %.2f ч.\nДистанция: %.2f км.\nСкорость: %.2f км/ч\nСожгли калорий: %.2f\n"
-		output := fmt.Sprintf(outputFormat, trainingType, walkTime.Hours(), distance, meanSpeed, spentCalories)
+		output := fmt.Sprintf("Тип тренировки: %s\nДлительность: %.2f ч.\nДистанция: %.2f км.\nСкорость: %.2f км/ч\nСожгли калорий: %.2f\n", trainingType, walkTime.Hours(), distance, meanSpeed, spentCalories)
 
 		return output, nil
 	case "Ходьба":
